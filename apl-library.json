@@ -1,0 +1,20 @@
+{
+  "name": "openwakeword",
+  "package": "openwakeword",
+  "version": "1.0.0",
+  "title": "مكتبة openwakeword — مكتبة openwakeword للغة APL للغة APL",
+  "description": "مكتبة openwakeword للغة APL. كلمات عربية للغة APL تلف حزمة openwakeword.",
+  "entry": "openwakeword_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "openwakeword"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "openwakeword"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-openwakeword"
+}
