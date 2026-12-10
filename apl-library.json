@@ -3,7 +3,7 @@
  "package": "openwakeword",
  "version": "1.0.0",
  "title": "مكتبة openwakeword للغة APL",
- "description": "مكتبة openwakeword للغة APL. كلمات عربية للغة APL تلف حزمة openwakeword.",
+ "description": "كشف كلمات التنبيه الصوتية بأسماء عربية: النماذج الجاهزة وكشف النشاط الصوتي.",
  "entry": "openwakeword_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
